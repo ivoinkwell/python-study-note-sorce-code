@@ -51,3 +51,15 @@ del list3
 
 list2.remove('P')
 print(list2)
+
+# 列表推导式
+
+list10 = [1, 2, 3, "Hello"]
+list11 = []
+
+# 循环
+for i in list10:
+    list11.append(i)
+
+# 推导式
+list11 = [i for i in list10]
